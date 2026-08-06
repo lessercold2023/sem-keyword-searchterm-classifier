@@ -1,5 +1,5 @@
 ---
-name: "keyword-classifier"
+name: "keyword-searchterm-classifier"
 description: "对网易跨境浏览器百度SEM搜索广告关键词/搜索词按投放场景分类（品牌/竞品/通用 → 实际账户10计划 → 45推广组）。规则来源：Mentor模板muban.xlsx + 关键词8.4手工深化 + 搜索词8.4实际账户，以此为准，不要自己瞎改。"
 ---
 
